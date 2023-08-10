@@ -1,9 +1,25 @@
 
 # 基本的な使い方
 
-## 実行方法
+## 立ち上げ方法
 
-カーネルの実行
+画面左のファイル選択からノートブックファイル(拡張子が .ipynbのファイル)を開くか、画面右のカーネルを選択します。
+
+![画面表示](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_base.png)
+
+ノートブックファイルが開いた状態になります。
+
+![画面表示](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_start.png)
+
+カーネル実行中の表示がない場合は、
+
+ツールバー -> "Kernel" -> "Restart Kernel" を選択してカーネルを実行します。
+
+プログラムを終了する場合は、
+
+ツールバー -> "Kernel" -> "Shutdown Kernel" を選択します。
+
+## プログラム実行方法
 
 ## カーネル
 
