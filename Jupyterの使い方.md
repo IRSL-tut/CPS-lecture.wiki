@@ -13,13 +13,21 @@
 
 カーネル実行中の表示がない場合は、
 
-ツールバー -> "Kernel" -> "Restart Kernel" を選択してカーネルを実行します。
+ツールバー の "Kernel" -> "Restart Kernel" を選択してカーネルを実行します。
 
 プログラムを終了する場合は、
 
-ツールバー -> "Kernel" -> "Shutdown Kernel" を選択します。
+ツールバー の "Kernel" -> "Shutdown Kernel" を選択します。
+
+![jupyter_tool](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_tools.png "ツールバー")
+
+ファイルアイコンをクリックするとファイル選択部分が隠されます。もう一度押すと現れます。
 
 ## プログラム実行方法
+
+セル（表示の行に相当します）を選択して、ツールアイコンから実行する（▶を押す）か、
+エディットモード（Enterキーを押します）に入って、[Shift] + [Enter] を入力します。
+
 
 ## カーネル
 
