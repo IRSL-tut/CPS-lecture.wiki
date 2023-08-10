@@ -5,11 +5,11 @@
 
 画面左のファイル選択からノートブックファイル(拡張子が .ipynbのファイル)を開くか、画面右のカーネルを選択します。
 
-![画面表示](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_base.png)
+![jupyter_start](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_base.png "jupyter初期画面")
 
 ノートブックファイルが開いた状態になります。
 
-![画面表示](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_start.png)
+![jupyter_open_file](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_start.png "jupyterファイルを開く")
 
 カーネル実行中の表示がない場合は、
 
@@ -53,6 +53,19 @@ Assembler, Choreonoid, Robot Programmingで実際に立ち上がるプログラ�
 エディットモードの時にESCキーを押すと、コマンドモードになります。
 
 コマンドモードで、セル上でEnterキーを押すとエディットモードになります。
+
+- エディットモード
+
+セル内にカーソルが現れる。
+
+![jupyter_edit_mode](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_edit_mode.png "エディットモード")
+
+- コマンドモード
+
+セルが暗転する。
+
+![jupyter_command_mode](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/jupyter/jupyter_command_mode.png "コマンドモード")
+
 
 ## タイプ
 
