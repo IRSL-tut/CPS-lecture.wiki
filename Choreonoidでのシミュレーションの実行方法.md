@@ -67,8 +67,7 @@ exec(open('/choreonoid_ws/install/share/irsl_choreonoid/sample/irsl_import.py').
 ri = RobotInterface('robotinterface.yaml')
 ```
 ```
-dat = ri.waitData('UltraSonic_Sensor0', timeout=1.0, clear=True)
-tm, data = dat
+data = ri.waitData('UltraSonic_Sensor0', timeout=1.0, clear=True)
 print(data.data)
 ```
 ## Tips
