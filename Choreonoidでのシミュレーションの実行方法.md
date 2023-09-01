@@ -20,7 +20,7 @@ source /choreonoid_ws/install/setup.bash
 $(dirname $(which choreonoid))/../lib/irsl_choreonoid_ros/scripts/generate_settings.sh --body Robot.body --wheel-joint WHEEL0 WHEEL1 WHEEL2 WHEEL3
 ```
 
-# シミュレーション環境での実行方法
+# シミュレーションの実行方法
 ## 共通
 jupyerのTerminalで以下を実行します．
 ```
