@@ -52,6 +52,11 @@ Assembler, Choreonoid, Robot Programmingで実際に立ち上がるプログラ�
 
 ダウンロードは、ファイルを選択して右クリックして "Download"を選びます。
 
+## 終了するときは
+
+ツールバー の "Kernel" -> "Shutdown All Kernels" を選択します。
+
+すべての立ち上がっているカーネルを終了します。
 
 # 詳しい説明
 
