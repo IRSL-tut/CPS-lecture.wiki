@@ -78,4 +78,13 @@ print(data.data)
 2. .cnoid ファイルの fix_root: を true にする
   - https://github.com/IRSL-tut/irsl_choreonoid_ros/blob/main/sample/fullset_robot.cnoid#L40
 
+### 箱型の物体をシミュレーション環境に出現させる
+1.  `roslaunch`実行後，シミュレーションを開始するまでに，アイテムツリーで`World`を選択肢，File->Load->Bodyと選択する．
+1. `/choreonoid_ws/install/share/choreonoid-2.0/model/misc`から`box.body`を選択する．
+1. 位置を調整する．
 
+### 床にテクスチャを付ける．
+1. テクスチャ画像ファイルを用意する．
+1. シェルで`cp /choreonoid_ws/install/share/irsl_choreonoid_ros/sample/floor_field.body .`とする．
+1. floor_field.bodyを開き，画像のファイル名を自分のファイルに書き換える．
+1. cnoidファイルを開き71行目付近にある`file: "${SHARE}/model/misc/floor.body"`を`floor_field.body`に書き換える．
