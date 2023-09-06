@@ -6,7 +6,7 @@ jupyerのTerminalで以下を実行する．
 ```
 bash
 source /choreonoid_ws/install/setup.bash
-$(dirname $(which choreonoid))/../lib/irsl_choreonoid_ros/scripts/generate_settings.sh --body Robot.body
+rosrun irsl_choreonoid_ros generate_settings.sh --body Robot.body
 ```
 
 ## 車輪ロボットの場合
@@ -17,7 +17,7 @@ jupyerのTerminalで以下を実行する．
 ```
 bash
 source /choreonoid_ws/install/setup.bash
-$(dirname $(which choreonoid))/../lib/irsl_choreonoid_ros/scripts/generate_settings.sh --body Robot.body --wheel-joint WHEEL0 WHEEL1 WHEEL2 WHEEL3
+rosrun irsl_choreonoid_ros generate_settings.sh --body Robot.body --wheel-joint WHEEL0 WHEEL1 WHEEL2 WHEEL3
 ```
 
 # シミュレーションの実行方法
