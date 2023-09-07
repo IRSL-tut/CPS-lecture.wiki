@@ -75,7 +75,8 @@
 ### アタッチしたパーツを取り外す
 
 パーツを右クリックして「Detach Parts」を選択することで、アタッチ後のパーツを取り外すことができます。
-*Note*
+
+**Note**
 Alignの操作を取り消したいときは、一度アタッチしてから、ディタッチで取り外してください。
 
 ![Detach parts](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/detach_parts.png)
