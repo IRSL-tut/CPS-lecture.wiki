@@ -28,6 +28,11 @@
 
 ![パーツのセレクト2](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/select_parts2.png)
 
+### パーツを移動させる
+
+- ALTキーを押しながらマウスカーソルを動かすと、マウスカーソルが指しているパーツが移動します。
+- 情報パネルでinitial_coordsを入力すると、座標系が移動します（平行移動と回転）。
+
 ### パーツをアタッチする
 
 紫色の突起は、他のパーツとの接続が可能な点を表しています。
