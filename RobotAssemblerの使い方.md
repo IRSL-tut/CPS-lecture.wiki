@@ -41,10 +41,11 @@
 
 サーボモータのホーンにある突起を左クリックで選択しましょう。
 選択した箇所は赤色になり、それと対応可能な箇所が水色で表示されます。
+
 ![パーツのアタッチ1](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/attach_parts1.png)
 
-水色になった箇所を左クリックすると2つとも緑色に変わり、
-アタッチ（取り付け）が可能な状態となります。
+水色になった箇所を左クリックすると2つとも緑色に変わり、アタッチ（取り付け）が可能な状態となります。
+この時明るい緑が１回目にクリックした接続点，暗い緑が２回目にクリックした接続点になります．
 
 ![パーツのアタッチ2](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/attach_parts2.png)
 
