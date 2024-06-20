@@ -67,7 +67,7 @@
 
 アタッチを行うと、2つのパーツが新しいパーツに置き換わります。
 
-![パーツのアタッチ3](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/attach_parts2.png)
+![パーツのアタッチ3](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/attach_parts3.png)
 
 
 ### アタッチの順番を決める
