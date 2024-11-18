@@ -1,7 +1,7 @@
 # シミュレーション用の設定ファイルの作り方
 ## 関節ロボット(車輪がないロボット)の場合
 jupyerのTerminalで以下を実行する．
-- <yourbodyfile>.bodyは、作成したbodyファイル名に置き換えてください．
+- ```<yourbodyfile>.body```は、作成したbodyファイル名に置き換えてください．
 
 ```
 bash
@@ -10,7 +10,7 @@ rosrun irsl_choreonoid_ros generate_settings.sh --body <yourbodyfile>.body
 
 ## 車輪ロボットの場合
 jupyerのTerminalで以下を実行する．
-- <yourbodyfile>.bodyは、作成したbodyファイル名に置き換えてください．
+- ```<yourbodyfile>.body```は、作成したbodyファイル名に置き換えてください．
 - `WHEELx`は自分のロボットの車輪となるJointのjoint nameに置き換えてください．
 
 ```
