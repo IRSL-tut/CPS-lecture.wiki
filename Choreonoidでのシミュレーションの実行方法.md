@@ -30,7 +30,7 @@ jupyerのPython3(ipykernel)で以下のコードを実行します．
 exec(open('/choreonoid_ws/install/share/irsl_choreonoid/sample/irsl_import.py').read())
 ```
 ```
-ri = RobotInterface('robotinterface.yaml')
+ri = RobotInterface('robot_interface.yaml')
 ```
 ```
 ri.sendAngleVector(npa([0.75, -0.75]), 2.0) # リストにはすべてのJointに対するデータを入れる
