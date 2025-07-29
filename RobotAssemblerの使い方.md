@@ -30,30 +30,35 @@
 - __拡大と縮小__ ホイールスクロール もしくは コントロール + 中ボタンドラッグ（上下）
 
 ## モデルを作成する
-任意のパーツを選択して配置を決めていくことで、ロボットのモデルを作ることができます。
+任意のパーツを選択して配置し、接続を決めていくことで、ロボットのモデルを作ることができます。
 
 ここでは、サーボモーターにフレームを取り付ける例を用いて説明していきます。
 
 ![3つのパーツをアタッチしたモデル](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/model_example.png "3つのパーツをアタッチしたモデル")
 
 ### パーツを配置する
+
 右側のリストにある各パーツのボタンを押すと、3Dビュー上にパーツが現れます。
 
-「Servo Parts (X-series)」タブにある、「Dynamixel XL-430」を配置してみましょう。
+「Servo Parts」タブにある、「Dynamixel XL-430」を配置してみましょう。
 
 ![パーツのセレクト1](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/select_parts1.png)
 
-同様に「Servo Parts (X-series)」タブにある、「Short hinge frame (Plug)」を配置します。
+同様に「Servo Parts」タブにある、「Hinge Short (Plug)」を配置します。
 
 ![パーツのセレクト2](https://github.com/IRSL-tut/CPS-lecture/blob/main/docs/images/assembler/select_parts2.png)
 
-### パーツを移動させる
+### パーツを移動する
 
 - ALTキーを押しながらマウスカーソルを動かすと、マウスカーソルが指しているパーツが平行移動します。
 - ALTキーとシフトキーを押しながらマウスカーソルを動かすと、マウスカーソルが指しているパーツが回転します。
 - 情報パネルでinitial_coordsを入力すると、座標系が移動します（平行移動と回転）。
 
 ### パーツをアタッチする
+
+パーツ同士を接続することをアタッチ(Attach)と言います。接続すると1つのロボットになって同時に動くようになります。
+
+対して、アライン(Align)は、パーツを接続可能な位置に並べるだけで、接続はされていない状態です。
 
 紫色の突起は、他のパーツとの接続が可能な点を表しています。
 
