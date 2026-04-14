@@ -26,7 +26,7 @@ ri.sendAngleVector(fv(0,PI/4,-PI/2,-PI/4,-PI/4), 2.0) # リストにはすべて
 ```
 
 ## センサデータの読み方
-jupyerのPython3(ipykernel)で以下の以下のコードを実行します．
+jupyerのRobot Programmingで以下の以下のコードを実行します．
 - `UltraSonic_Sensor0`robotinterface.yamlに記載のあるセンサ名に読み替えてください．
 ```
 exec(open('/choreonoid_ws/install/share/irsl_choreonoid/sample/irsl_import.py').read())
