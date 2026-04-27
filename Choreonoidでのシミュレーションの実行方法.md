@@ -19,9 +19,14 @@ roslaunch run_sim_robot.launch
 jupyerのRobot Programmingで以下のコードを実行します．
 ```
 exec(open('/choreonoid_ws/install/share/irsl_choreonoid/sample/irsl_import.py').read())
-
+```
+```
+# RobotInterfaceインスタンスの作成
 ri = RobotInterface('robot_interface.yaml')
 
+```
+```
+# RobotInterfaceに対して各関節角度を指定する
 ri.sendAngleVector(fv(0,PI/4,-PI/2,-PI/4,-PI/4), 2.0) # リストにはすべてのJointに対するデータを入れる
 ```
 
@@ -57,11 +62,16 @@ print(data.data)
             ```
         1. 目標位置を決める（以下コードは現在位置から相対移動させて決めている）
             ```
+                # DrawInterfaceインスタンスの作成
                 di = DrawInterface()
+            ```
+            ```
                 # 現在のエンドエフェクタ座標を取得
                 tgt = mkshapes.makeCoords(coords=robot.arm.endEffector, lenght=0.05, linWidth=5)
                 # モデル上で表示
                 di.addObject(tgt)
+            ```
+            ```
                 # 目標を世界座標系でZ方向に+0.05[m]移動させる
                 tgt.translate(fv(0.05,0,0))
             ```
