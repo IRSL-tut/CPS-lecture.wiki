@@ -57,6 +57,7 @@ print(data.data)
             ```
         1. 目標位置を決める（以下コードは現在位置から相対移動させて決めている）
             ```
+                di = DrawInterface()
                 # 現在のエンドエフェクタ座標を取得
                 tgt = mkshapes.makeCoords(coords=robot.arm.endEffector, lenght=0.05, linWidth=5)
                 # モデル上で表示
