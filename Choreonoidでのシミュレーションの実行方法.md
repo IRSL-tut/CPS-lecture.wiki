@@ -60,29 +60,33 @@ print(data.data)
                           joint_list = ['LINK_0', 'LINK_1', 'LINK_2', 'LINK_3']
                           )
             ```
+        1. ロボットの関節角をシミュレータと同じにする．
+            ```
+            robot.angleVector(fv(0,PI/4,-PI/2,-PI/4,-PI/4))
+            ```
         1. 目標位置を決める（以下コードは現在位置から相対移動させて決めている）
             ```
-                # DrawInterfaceインスタンスの作成
-                di = DrawInterface()
+            # DrawInterfaceインスタンスの作成
+            di = DrawInterface()
             ```
             ```
-                # 現在のエンドエフェクタ座標を取得
-                tgt = mkshapes.makeCoords(coords=robot.arm.endEffector, lenght=0.05, linWidth=5)
-                # モデル上で表示
-                di.addObject(tgt)
+            # 現在のエンドエフェクタ座標を取得
+            tgt = mkshapes.makeCoords(coords=robot.arm.endEffector, lenght=0.05, linWidth=5)
+            # モデル上で表示
+            di.addObject(tgt)
             ```
             ```
-                # 目標を世界座標系でZ方向に+0.05[m]移動させる
-                tgt.translate(fv(0.05,0,0))
+            # 目標を世界座標系でZ方向に+0.05[m]移動させる
+            tgt.translate(fv(0.05,0,0))
             ```
         1. IKで解く(constraintについてはロボットの自由度によっては設定できないので適宜'xyz'などに変更する)
             ```
-                robot.arm.inverseKinematics(tgt, addNoise=0.5, constraint='xyzRPY')
+            robot.arm.inverseKinematics(tgt, addNoise=0.5, constraint='xyzRPY')
             ```
         1. モデルの状態を確認する．
         1. 問題なければRobotInterfaceを使って動作させる．
            ```
-               ri.sendAngleVector(robot.angleVector(), tm=5.0)
+           ri.sendAngleVector(robot.angleVector(), tm=5.0)
            ```
     - 参考
         - https://github.com/IRSL-tut/CPS-lecture/blob/main/notebooks/cps_lecture_robot_model.ipynb
