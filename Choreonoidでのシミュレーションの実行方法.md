@@ -37,7 +37,7 @@ jupyerのRobot Programmingで以下の以下のコードを実行します．
 exec(open('/choreonoid_ws/install/share/irsl_choreonoid/sample/irsl_import.py').read())
 ```
 ```
-ri = RobotInterface('robotinterface.yaml')
+ri = RobotInterface('robot_interface.yaml')
 ```
 ```
 data = ri.waitData('UltraSonic_Sensor0', timeout=1.0, clear=True)
